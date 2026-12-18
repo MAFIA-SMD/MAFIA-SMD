@@ -1,0 +1,26 @@
+{
+  "description": "MAFIA-SMD – Premium WhatsApp Multi-Device BOT | Baileys Automation | Official Website & Deployment Portal. Owners: ALI RAZA & AHMAD",
+  "env": {
+    "GITHUB_TOKEN": {
+      "description": "Read-only fine-grained GitHub token, sirf private repo ke liye. Owners: ALI RAZA & AHMAD",
+      "required": true
+    },
+    "MAFIA": {
+      "description": "Server number: pehle server par 1, doosre par 2, teesre par 3",
+      "required": false,
+      "value": "1"
+    },
+    "MONGODB_URL": {
+      "description": "MongoDB connection URL",
+      "required": true
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "name": "MAFIA-SMD",
+  "repository": "https://github.com/MAFIA-SMD/MAFIA-SMD"
+}
