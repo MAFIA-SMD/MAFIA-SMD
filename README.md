@@ -21,9 +21,9 @@
 
 <div align="center">
 
-### 𝜜𝐿𝛪 𝑅𝜟𝛧𝜜 &nbsp;⚜️&nbsp; 𝜜𝐻𝛭𝜜𝐷
+### 𝜜𝐿𝛪 𝑅𝜟𝛧𝜜 &nbsp;⚜️&nbsp; 𝜜𝐻𝛭𝜩𝐷
 
-**Ali Raza & Ahmad**
+**Ali Raza & Ahmed**
 
 </div>
 
@@ -68,6 +68,6 @@
 
 **☠️ OUT OF YOUR MIND ☠️**
 
-👑 𝜜𝐿𝛪 𝑅𝜟𝛧𝜜 & 𝜜𝐻𝛭𝜜𝐷
+👑 𝜜𝐿𝛪 𝑅𝜟𝛧𝜜 & 𝜜𝐻𝛭𝜩𝐷
 
 </div>
